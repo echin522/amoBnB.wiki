@@ -50,7 +50,7 @@
 | `updated_at`      | datetime  | not null                       |
 
 + `reserver_id` references `users`  
-+ `listing` references `listing`
++ `listing_id` references `listing_id`
 + index on `[:listing_id, :reserver_id], unique: true`
-+ `belongs_to listing`
 + `belongs_to reserver`
++ `belongs_to listing`
