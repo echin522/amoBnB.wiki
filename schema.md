@@ -37,6 +37,7 @@ _| `offerings`          | string    | not null                       |_
 + `owner_id` references `users`
 + index on `owner_id`
 + `belongs_to owner`
+
   
 ## `reservations`
 | column name       | data type | details                        |
@@ -44,13 +45,29 @@ _| `offerings`          | string    | not null                       |_
 | `id`              | integer   | not null, primary key          |
 | `start_date`      | datetime  | not null                       |
 | `end_date`        | datetime  | not null                       |
-| `listing_id`      | integer   | not null, indexed, foreign key |             
+| `listing_id`      | integer   | not null, indexed, foreign key |
 | `reserver_id`     | integer   | not null, indexed, foreign key |
 | `number_of_guests`| integer   | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + `reserver_id` references `users`  
-+ `listing_id` references `listing_id`
++ `listing_id` references `listing`
 + index on `[:listing_id, :reserver_id], unique: true`
 + `belongs_to reserver`
++ `belongs_to listing`
+
+
+## `reviews`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `rating           | integer   | not null                       |
+| `body`            | string    | not null                       |
+| `listing_id`      | integer   | not null, indexed, foreign key |
+| `reviewer_id`     | integer   | not null, indexed, foreign key |
+| `updated_at`      | datetime  | not null                       |
+
++ `reviewer_id` references `users`  
++ `listing_id` references `listing`
++ `belongs_to reviewer`
 + `belongs_to listing`
