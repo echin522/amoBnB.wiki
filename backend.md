@@ -21,6 +21,8 @@
 + `PATCH /api/listings/:id` - edit a listing
 + `DELETE /api/listings/:id` - remove a listing
 
-### `reservation`
+### `reservations`
++ `GET /api/listings/:id` - returns a reservation
 + `POST /api/reservations` - makes a reservation
++ `PATCH /api/listings/:id` - edit a reservation
 + `DELETE /api/reservations/:id` - cancels a reservation
