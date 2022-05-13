@@ -28,7 +28,7 @@
 | `id`                 | integer   | not null, primary key          |
 | `title`              | string    | not null                       |
 | `description`        | string    | not null                       |
-| _offerings_          | string    | not null                     |
+| `offerings`          | string    | not null                       |
 | `location`           | string    | not null                       |
 | `owner_id`           | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
