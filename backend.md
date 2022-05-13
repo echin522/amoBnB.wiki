@@ -24,9 +24,9 @@
 + `DELETE /api/listings/:id` - remove a listing
 
 ### `reviews`
-+ `POST`
-+ `DELETE`
-+ `PATCH`
++ `POST /api/reviews` - creates a new review
++ `PATCH /api/reviews/:id` - edits an existing review
++ `DELETE /api/reviews/:id` -removes a review
 
 ### `reservations`
 + `GET /api/listings/:id` - returns a reservation
