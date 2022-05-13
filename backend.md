@@ -7,8 +7,10 @@
 ## API Endpoints
 
 ### `users`
-+ `GET /api/users` - returns the user information
++ `GET /api/users/:id` - returns the user information
 + `POST /api/users` - sign up
++ `PATCH /api/users/:id` - update user information
++ `DELETE /api/users/:id` - delete a profile
 
 ### `session`
 + `POST /api/session` - log in
@@ -20,6 +22,11 @@
 + `POST /api/listings` - creates a listing
 + `PATCH /api/listings/:id` - edit a listing
 + `DELETE /api/listings/:id` - remove a listing
+
+### `reviews`
++ `POST`
++ `DELETE`
++ `PATCH`
 
 ### `reservations`
 + `GET /api/listings/:id` - returns a reservation
