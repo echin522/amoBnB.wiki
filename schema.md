@@ -61,7 +61,7 @@
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `rating           | integer   | not null                       |
+| `rating`          | integer   | not null                       |
 | `body`            | string    | not null                       |
 | `listing_id`      | integer   | not null, indexed, foreign key |
 | `reviewer_id`     | integer   | not null, indexed, foreign key |
