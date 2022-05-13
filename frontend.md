@@ -13,6 +13,8 @@
   + `ListingsForm`
 + `/listings/:listingId`
   + `ListingShow`
+  + `ReviewIndex`
+     + `ReviewIndexItem`
 + `/listings/:listingId/edit`
   + `ListingForm`
 + `/reservations/new`
