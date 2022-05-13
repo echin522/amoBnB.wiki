@@ -48,6 +48,7 @@
 | `listing_id`      | integer   | not null, indexed, foreign key |
 | `reserver_id`     | integer   | not null, indexed, foreign key |
 | `number_of_guests`| integer   | not null                       |
+| `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + `reserver_id` references `users`  
@@ -65,6 +66,7 @@
 | `body`            | string    | not null                       |
 | `listing_id`      | integer   | not null, indexed, foreign key |
 | `reviewer_id`     | integer   | not null, indexed, foreign key |
+| `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + `reviewer_id` references `users`  
