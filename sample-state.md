@@ -45,7 +45,14 @@
             },
         reservations: {
             
-        }
+        },
+        reviews: {
+            412: {
+                id: 412,
+                user_id: 18,
+                listing_id: 3,
+            }
+        },
     }
     ui: {
         loading: true/false,
