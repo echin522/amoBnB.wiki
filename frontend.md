@@ -11,7 +11,8 @@
     + `ListingIndexItem`
 + `/listings/new`
   + `ListingsForm`
-+ `/listings/:listingId`
++ `/browse/listings/`
++ `/browse/listings/:listingId`
   + `ListingShow`
   + `ReviewIndex`
      + `ReviewIndexItem`
