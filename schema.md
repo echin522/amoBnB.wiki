@@ -30,7 +30,10 @@
 | `title`              | string    | not null                       |
 | `description`        | string    | not null                       |
 | `offerings`          | string    | not null                       |
-| `location`           | string    | not null                       |
+| `address`            | string    | not null                       |
+| `lat`                | float     | not null                       |
+| `lng`                | float     | not null                       |
+| `max_guests`         | integer   | not null                       |
 | `owner_id`           | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
